@@ -79,13 +79,13 @@ const userDetails = {
   },
   // retrieve likes that this user have made, to colored the heart of posts were liked by this user 
   likes: [{
-      userName: 'user',
-      postId: 'hh7O5oWfWucVzGbHH2pa'
-    },
-    {
-      userName: 'user',
-      postId: '3IOnFoQexRcofs5OhBXO'
-    }
+    userName: 'user',
+    postId: 'hh7O5oWfWucVzGbHH2pa'
+  },
+  {
+    userName: 'user',
+    postId: '3IOnFoQexRcofs5OhBXO'
+  }
   ],
 
   // retrieve friends of this user
@@ -100,3 +100,6 @@ const userDetails = {
     }
   }]
 };
+
+
+// teste dia 25/08
